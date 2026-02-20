@@ -1,0 +1,17 @@
+{
+  "name": "fb-reply-tool",
+  "version": "1.0.0",
+  "description": "Multi-agent Facebook Tet 2026 auto-reply demo tool",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.7",
+    "openai": "^4.78.1",
+    "p-queue": "^8.0.1",
+    "puppeteer-core": "^23.11.1"
+  }
+}
